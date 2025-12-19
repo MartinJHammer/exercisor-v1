@@ -1,0 +1,15 @@
+{
+  "name": "Angular Dev Container",
+  "dockerComposeFile": ["../frontend/docker-compose.yml"],
+  "service": "app",
+  "workspaceFolder": "/app",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "angular.ng-template",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}
