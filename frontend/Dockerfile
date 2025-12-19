@@ -1,8 +1,6 @@
-FROM node:lts-alpine3.23
+FROM mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm AS development
 
 WORKDIR /app
-
-RUN npm install -g pnpm
 
 RUN corepack enable && corepack prepare pnpm@latest --activate
 
